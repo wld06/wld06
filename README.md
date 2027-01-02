@@ -1,49 +1,56 @@
-<div data-importer="socials" align="center">
-  <a href="https://www.linkedin.com/in/walid-el-ourfi-432827267/" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="linkedin logo"  />
-  </a>
+<div align="center">
+
+<img src="banner.svg" alt="Walid El Ourfi, Software Developer" width="100%">
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/walid-el-ourfi-432827267/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-1E3A5F?style=for-the-badge)](https://wld06.github.io/portfolio/)
+[![Email](https://img.shields.io/badge/Email-0F766E?style=for-the-badge)](mailto:walidelourfi@gmail.com)
+
 </div>
 
-###
+## About me
 
-<h1 data-importer="text" align="center">hey there 👋</h1>
+Junior software developer
 
-###
+- Studying **Software Engineering** at UNIR
+- Currently building **tinykvd**, a Redis-style server, to learn C and systems programming
 
-<h3 data-importer="text" align="left">About Me</h3>
+## Projects
 
-###
+<table>
+<tr>
+<td width="50%" valign="top">
 
-<p data-importer="text" align="left">I'm Walid from Spain<br><br>Currently I am a software engineering student @ UNIR</p>
+### [KuPreu](https://github.com/wld06/KuPreu)<img width="300" height="75" alt="banner" src="https://github.com/user-attachments/assets/6a46c78a-292d-4437-afe5-7ff9250aba0b" />
 
-###
 
-<h3 data-importer="text" align="left">Language and tools</h3>
+REST API that finds the cheapest store for each item on a shopping list.
 
-###
+- JWT authentication and Redis rate limiting
+- 249 automated tests, run by GitHub Actions
 
-<img data-importer="image" align="right" height="200" src="https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExcTYxeDQ1ZjlybTBrbXl1ZjIwM2N2bzltdzR2MW1yYWl3aWptNnIycyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/xonOzxf2M8hNu/giphy.gif"  />
+`Java` `Spring Boot` `MySQL` `Redis` `MongoDB`
 
-###
+</td>
+<td width="50%" valign="top">
 
-<div data-importer="techs" align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/azure/azure-original.svg" height="40" alt="azure logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" height="40" alt="c logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" height="40" alt="cplusplus logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" height="40" alt="csharp logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="40" alt="git logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" height="40" alt="github logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="40" alt="java logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" height="40" alt="linux logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="40" alt="postgresql logo"  />
+### [tinykvd](https://github.com/wld06/tinykvd)
+
+Redis-style key-value server in C, based on the book *Build Your Own Redis*.
+
+- Event loop with `poll()` and request pipelining
+- Hash table with progressive rehashing
+
+`C` `Linux` `TCP sockets`
+
+</td>
+</tr>
+</table>
+
+## Tech stack
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=cs,dotnet,java,spring,c,py,mysql,redis,mongodb,docker,linux,git,githubactions&perline=13" alt="C#, .NET, Java, Spring, C, Python, MySQL, Redis, MongoDB, Docker, Linux, Git, GitHub Actions">
+
 </div>
-
-###
