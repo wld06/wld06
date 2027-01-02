@@ -21,7 +21,7 @@ Junior software developer
 <tr>
 <td width="50%" valign="top">
 
-### [KuPreu](https://github.com/wld06/KuPreu)<img width="300" height="75" alt="banner" src="https://github.com/user-attachments/assets/6a46c78a-292d-4437-afe5-7ff9250aba0b" />
+### [KuPreu](https://github.com/wld06/KuPreu)
 
 
 REST API that finds the cheapest store for each item on a shopping list.
